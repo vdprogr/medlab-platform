@@ -29,6 +29,7 @@
         <module>lab-integration-service</module>
         <module>results-service</module>
         <module>api-gateway</module>
+        <module>notification-service</module>
     </modules>
 
     <dependencyManagement>
