@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: lab-integration-service
+server:
+  port: 8084

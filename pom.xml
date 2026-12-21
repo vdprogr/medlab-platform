@@ -26,6 +26,7 @@
         <module>patient-service</module>
         <module>clinic-service</module>
         <module>scheduling-service</module>
+        <module>lab-integration-service</module>
     </modules>
 
     <dependencyManagement>
