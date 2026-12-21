@@ -28,6 +28,7 @@
         <module>scheduling-service</module>
         <module>lab-integration-service</module>
         <module>results-service</module>
+        <module>api-gateway</module>
     </modules>
 
     <dependencyManagement>
