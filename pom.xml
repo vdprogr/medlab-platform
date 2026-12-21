@@ -25,6 +25,7 @@
         <module>common</module>
         <module>patient-service</module>
         <module>clinic-service</module>
+        <module>scheduling-service</module>
     </modules>
 
     <dependencyManagement>
