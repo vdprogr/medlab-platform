@@ -24,6 +24,7 @@
         <!-- IntelliJ додасть модулі сюди сам -->
         <module>common</module>
         <module>patient-service</module>
+        <module>clinic-service</module>
     </modules>
 
     <dependencyManagement>
