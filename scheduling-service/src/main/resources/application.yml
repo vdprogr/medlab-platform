@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: scheduling-service
+server:
+  port: 8083
