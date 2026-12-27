@@ -26,3 +26,5 @@ replay_pid*
 target/
 .idea/
 *.iml
+# Generated Synthea data (see README)
+data/
