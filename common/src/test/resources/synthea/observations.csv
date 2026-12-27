@@ -1,0 +1,61 @@
+DATE,PATIENT,ENCOUNTER,CATEGORY,CODE,DESCRIPTION,VALUE,UNITS,TYPE
+2008-06-07T10:32:59Z,5c9f20d5-8361-b331-9267-5303ca5b136a,5c9f20d5-8361-b331-5144-51d2464f1169,laboratory,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.2,%,numeric
+2008-06-07T10:32:59Z,5c9f20d5-8361-b331-9267-5303ca5b136a,5c9f20d5-8361-b331-5144-51d2464f1169,vital-signs,8302-2,Body Height,182.8,cm,numeric
+2008-06-07T10:32:59Z,5c9f20d5-8361-b331-9267-5303ca5b136a,5c9f20d5-8361-b331-5144-51d2464f1169,laboratory,6299-2,Urea nitrogen [Mass/volume] in Blood,13.5,mg/dL,numeric
+2008-06-07T10:32:59Z,5c9f20d5-8361-b331-9267-5303ca5b136a,5c9f20d5-8361-b331-5144-51d2464f1169,laboratory,38483-4,Creatinine [Mass/volume] in Blood,1.4,mg/dL,numeric
+2015-08-08T10:32:59Z,5c9f20d5-8361-b331-9267-5303ca5b136a,5c9f20d5-8361-b331-c541-dd00344d7514,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketone test = trace (finding),{nominal},text
+2017-03-26T00:20:23Z,5393ea7f-1fea-4064-9df4-460a2f662d07,5393ea7f-1fea-4064-52c8-ab0be0c6b97e,vital-signs,8310-5,Body temperature,37.1,Cel,numeric
+2017-10-03T01:20:23Z,5393ea7f-1fea-4064-9df4-460a2f662d07,5393ea7f-1fea-4064-86bb-1d6c7e80a0bf,laboratory,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,5.9,%,numeric
+2017-10-03T01:20:23Z,5393ea7f-1fea-4064-9df4-460a2f662d07,5393ea7f-1fea-4064-86bb-1d6c7e80a0bf,laboratory,6299-2,Urea nitrogen [Mass/volume] in Blood,11.8,mg/dL,numeric
+2017-10-03T01:20:23Z,5393ea7f-1fea-4064-9df4-460a2f662d07,5393ea7f-1fea-4064-86bb-1d6c7e80a0bf,laboratory,38483-4,Creatinine [Mass/volume] in Blood,1.2,mg/dL,numeric
+2022-11-01T01:20:23Z,5393ea7f-1fea-4064-9df4-460a2f662d07,5393ea7f-1fea-4064-8ac8-ed110e45cd50,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketone test = trace (finding),{nominal},text
+2017-01-21T16:13:23Z,10ca2e4f-9402-1da8-54f1-059e62503949,10ca2e4f-9402-1da8-1b57-331f1a271cf2,vital-signs,8302-2,Body Height,164.5,cm,numeric
+2018-12-29T17:39:28Z,10ca2e4f-9402-1da8-54f1-059e62503949,10ca2e4f-9402-1da8-b5d4-4f7def6ebb19,laboratory,5792-7,Glucose [Mass/volume] in Urine by Test strip,10.9,mg/dL,numeric
+2018-12-29T17:39:28Z,10ca2e4f-9402-1da8-54f1-059e62503949,10ca2e4f-9402-1da8-b5d4-4f7def6ebb19,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketones not detected (finding),{nominal},text
+2020-02-08T16:13:23Z,10ca2e4f-9402-1da8-54f1-059e62503949,10ca2e4f-9402-1da8-7f80-67212462cf2c,laboratory,718-7,Hemoglobin [Mass/volume] in Blood,15.4,g/dL,numeric
+2026-02-28T16:13:23Z,10ca2e4f-9402-1da8-54f1-059e62503949,10ca2e4f-9402-1da8-dd8d-8781266389ee,laboratory,718-7,Hemoglobin [Mass/volume] in Blood,14.7,g/dL,numeric
+2017-11-01T08:35:00Z,552461fe-485c-659e-a02a-3f43b6f4d209,552461fe-485c-659e-7d0b-8fdb035422d1,laboratory,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.4,%,numeric
+2017-11-01T08:35:00Z,552461fe-485c-659e-a02a-3f43b6f4d209,552461fe-485c-659e-7d0b-8fdb035422d1,vital-signs,8302-2,Body Height,174.9,cm,numeric
+2017-11-01T08:35:00Z,552461fe-485c-659e-a02a-3f43b6f4d209,552461fe-485c-659e-7d0b-8fdb035422d1,laboratory,6299-2,Urea nitrogen [Mass/volume] in Blood,11.4,mg/dL,numeric
+2017-11-01T08:35:00Z,552461fe-485c-659e-a02a-3f43b6f4d209,552461fe-485c-659e-7d0b-8fdb035422d1,laboratory,38483-4,Creatinine [Mass/volume] in Blood,0.8,mg/dL,numeric
+2023-09-08T09:55:17Z,552461fe-485c-659e-a02a-3f43b6f4d209,552461fe-485c-659e-52a8-d9ba739a1c9a,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketones not detected (finding),{nominal},text
+2017-04-18T07:26:30Z,65e491ad-3985-e16e-73c6-65651b7f5b57,65e491ad-3985-e16e-d24c-6259fd35e6bb,vital-signs,8310-5,Body temperature,38.8,Cel,numeric
+2017-07-28T01:26:30Z,65e491ad-3985-e16e-73c6-65651b7f5b57,65e491ad-3985-e16e-cf4c-afb0cf553452,laboratory,6690-2,Leukocytes [#/volume] in Blood by Automated count,10.0,10*3/uL,numeric
+2017-07-28T01:26:30Z,65e491ad-3985-e16e-73c6-65651b7f5b57,65e491ad-3985-e16e-cf4c-afb0cf553452,laboratory,718-7,Hemoglobin [Mass/volume] in Blood,16.1,g/dL,numeric
+2021-11-14T21:27:29Z,65e491ad-3985-e16e-73c6-65651b7f5b57,65e491ad-3985-e16e-472d-8fa9f993ebe5,laboratory,718-7,Hemoglobin [Mass/volume] in Blood,12.3,g/dL,numeric
+2021-11-14T22:07:29Z,65e491ad-3985-e16e-73c6-65651b7f5b57,65e491ad-3985-e16e-472d-8fa9f993ebe5,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketones not detected (finding),{nominal},text
+2017-12-12T17:24:09Z,b23188ac-9529-2450-e0b7-58adb2b38de6,b23188ac-9529-2450-0449-c8be27eb5bfc,laboratory,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.0,%,numeric
+2017-12-12T17:24:09Z,b23188ac-9529-2450-e0b7-58adb2b38de6,b23188ac-9529-2450-0449-c8be27eb5bfc,vital-signs,8302-2,Body Height,162.5,cm,numeric
+2017-12-12T17:24:09Z,b23188ac-9529-2450-e0b7-58adb2b38de6,b23188ac-9529-2450-0449-c8be27eb5bfc,laboratory,6299-2,Urea nitrogen [Mass/volume] in Blood,18.7,mg/dL,numeric
+2017-12-12T17:24:09Z,b23188ac-9529-2450-e0b7-58adb2b38de6,b23188ac-9529-2450-0449-c8be27eb5bfc,laboratory,38483-4,Creatinine [Mass/volume] in Blood,0.7,mg/dL,numeric
+2026-01-27T17:24:09Z,b23188ac-9529-2450-e0b7-58adb2b38de6,b23188ac-9529-2450-509b-efd33cb04bba,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketone test = trace (finding),{nominal},text
+2017-01-24T09:19:44Z,0c1e1add-0fb2-9ad8-d9fb-22dd45ab41e3,0c1e1add-0fb2-9ad8-7577-ad4c4ab73faa,laboratory,2345-7,Glucose [Mass/volume] in Serum or Plasma,120.0,mg/dL,numeric
+2017-01-24T09:19:44Z,0c1e1add-0fb2-9ad8-d9fb-22dd45ab41e3,0c1e1add-0fb2-9ad8-7577-ad4c4ab73faa,laboratory,3094-0,Urea nitrogen [Mass/volume] in Serum or Plasma,7.3,mg/dL,numeric
+2017-01-24T09:19:44Z,0c1e1add-0fb2-9ad8-d9fb-22dd45ab41e3,0c1e1add-0fb2-9ad8-7577-ad4c4ab73faa,laboratory,2160-0,Creatinine [Mass/volume] in Serum or Plasma,1.9,mg/dL,numeric
+2017-01-24T09:19:44Z,0c1e1add-0fb2-9ad8-d9fb-22dd45ab41e3,0c1e1add-0fb2-9ad8-7577-ad4c4ab73faa,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketone test = + (finding),{nominal},text
+2017-01-24T09:19:44Z,0c1e1add-0fb2-9ad8-d9fb-22dd45ab41e3,0c1e1add-0fb2-9ad8-7577-ad4c4ab73faa,vital-signs,8302-2,Body Height,155.4,cm,numeric
+2017-01-10T08:02:42Z,110f43f1-8470-082d-3cb0-0951f5a68180,110f43f1-8470-082d-be61-1509bb545b86,vital-signs,8310-5,Body temperature,37.6,Cel,numeric
+2017-03-14T00:02:42Z,110f43f1-8470-082d-3cb0-0951f5a68180,110f43f1-8470-082d-b436-0383c5c6b9ea,laboratory,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,numeric
+2017-03-14T00:02:42Z,110f43f1-8470-082d-3cb0-0951f5a68180,110f43f1-8470-082d-b436-0383c5c6b9ea,laboratory,6299-2,Urea nitrogen [Mass/volume] in Blood,15.6,mg/dL,numeric
+2017-03-14T00:02:42Z,110f43f1-8470-082d-3cb0-0951f5a68180,110f43f1-8470-082d-b436-0383c5c6b9ea,laboratory,38483-4,Creatinine [Mass/volume] in Blood,1.1,mg/dL,numeric
+2018-07-17T02:08:06Z,110f43f1-8470-082d-3cb0-0951f5a68180,110f43f1-8470-082d-fb4b-2d00057af769,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketones not detected (finding),{nominal},text
+2017-11-13T05:44:06Z,976e3f24-1d50-efda-229a-1e6d1714f0cd,976e3f24-1d50-efda-0339-a63e95764d98,laboratory,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,5.9,%,numeric
+2017-11-13T05:44:06Z,976e3f24-1d50-efda-229a-1e6d1714f0cd,976e3f24-1d50-efda-0339-a63e95764d98,vital-signs,8302-2,Body Height,178.6,cm,numeric
+2017-11-13T05:44:06Z,976e3f24-1d50-efda-229a-1e6d1714f0cd,976e3f24-1d50-efda-0339-a63e95764d98,laboratory,6299-2,Urea nitrogen [Mass/volume] in Blood,19.8,mg/dL,numeric
+2017-11-13T05:44:06Z,976e3f24-1d50-efda-229a-1e6d1714f0cd,976e3f24-1d50-efda-0339-a63e95764d98,laboratory,38483-4,Creatinine [Mass/volume] in Blood,1.4,mg/dL,numeric
+2022-09-25T07:12:05Z,976e3f24-1d50-efda-229a-1e6d1714f0cd,976e3f24-1d50-efda-5b78-2dca46b71e4e,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketones not detected (finding),{nominal},text
+2017-01-02T20:14:10Z,7ee37e08-323a-9da3-54a6-f9f98f704897,7ee37e08-323a-9da3-7cf2-8cf78b485222,vital-signs,8302-2,Body Height,167.1,cm,numeric
+2017-01-02T20:14:10Z,7ee37e08-323a-9da3-54a6-f9f98f704897,7ee37e08-323a-9da3-7cf2-8cf78b485222,laboratory,6690-2,Leukocytes [#/volume] in Blood by Automated count,4.4,10*3/uL,numeric
+2017-01-02T20:14:10Z,7ee37e08-323a-9da3-54a6-f9f98f704897,7ee37e08-323a-9da3-7cf2-8cf78b485222,laboratory,718-7,Hemoglobin [Mass/volume] in Blood,15.3,g/dL,numeric
+2020-07-06T21:37:03Z,7ee37e08-323a-9da3-54a6-f9f98f704897,7ee37e08-323a-9da3-4098-7a6a1ddc4c0f,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketones not detected (finding),{nominal},text
+2023-01-23T20:14:10Z,7ee37e08-323a-9da3-54a6-f9f98f704897,7ee37e08-323a-9da3-7c15-993155b0b2ba,laboratory,718-7,Hemoglobin [Mass/volume] in Blood,14.5,g/dL,numeric
+2020-03-01T08:00:00Z,5c9f20d5-8361-b331-9267-5303ca5b136a,enc-1,laboratory,2823-3,"Potassium, ""serum"" level",4.1,mmol/L,numeric
+2020-03-01T08:00:00Z,5c9f20d5-8361-b331-9267-5303ca5b136a,enc-1,laboratory,6298-4,Potassium [Moles/volume] in Blood,4.4,,numeric
+2020-03-01T08:00:00Z,5c9f20d5-8361-b331-9267-5303ca5b136a,enc-1,laboratory,99999-9,"Cholesterol, total (unknown to the reference table)",180,mg/dL,numeric
+not-a-date,5c9f20d5-8361-b331-9267-5303ca5b136a,enc-1,laboratory,2823-3,Potassium [Moles/volume] in Serum or Plasma,4.1,mmol/L,numeric
+2020-03-01T08:00:00Z,5c9f20d5-8361-b331-9267-5303ca5b136a,enc-1,laboratory,2823-3,Potassium [Moles/volume] in Serum or Plasma,abc,mmol/L,numeric
+2020-03-01T08:00:00Z,5c9f20d5-8361-b331-9267-5303ca5b136a,enc-1,laboratory,2823-3,Potassium [Moles/volume] in Serum or Plasma,,mmol/L,numeric
+2020-03-01T08:00:00Z,00000000-0000-0000-0000-000000000000,enc-1,laboratory,2823-3,Potassium [Moles/volume] in Serum or Plasma,4.1,mmol/L,numeric
+2020-03-01T08:00:00Z,5c9f20d5-8361-b331-9267-5303ca5b136a,enc-1,laboratory,5799-2,Leukocyte esterase [Presence] in Urine by Test strip,0.0,{presence},numeric
+2020-03-01T08:00:00Z,5c9f20d5-8361-b331-9267-5303ca5b136a
+2020-03-01T08:00:00Z,5c9f20d5-8361-b331-9267-5303ca5b136a,enc-1,laboratory,2823-3,Potassium [Moles/volume] in Serum or Plasma,4.1,mmol/L,boolean

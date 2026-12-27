@@ -45,6 +45,48 @@ Expected response: `{"status":"UP"}`
 | `notification-service` | 8086 | Notifications |
 | `audit-service` | 8087 | Audit log |
 
+## Synthea data
+
+Test data for patients and lab results is generated locally with [Synthea](https://github.com/synthetichealth/synthea). The generated data is not committed (`data/` is in `.gitignore`).
+
+Requires JDK 17+ (the project uses 21). Clone Synthea outside this repository, pinned to a release tag:
+
+```bash
+git clone --depth 1 --branch v4.0.0 https://github.com/synthetichealth/synthea.git
+cd synthea
+```
+
+Generate 1000 patients with a fixed seed and CSV export (about 8 minutes the first time, it also downloads Gradle dependencies). Replace the base directory with the absolute path of your checkout of this repository:
+
+```bash
+./run_synthea -s 12345 -r 20260101 -p 1000 \
+  --exporter.csv.export=true \
+  --exporter.fhir.export=false \
+  --exporter.hospital.fhir.export=false \
+  --exporter.practitioner.fhir.export=false \
+  --exporter.baseDirectory=<path-to-medlab-platform>/data/synthea/
+```
+
+On Windows PowerShell use `.\run_synthea.bat` with the same arguments. `-s` is the seed and `-r` fixes the reference date (YYYYMMDD) so the output does not change from day to day. The CSV files end up in `data/synthea/csv/`. Synthea writes a few more than 1000 rows to `patients.csv`, because deceased patients are included.
+
+### Import
+
+The importer lives in `common` (`com.medlab.common.importer`, plain Java, no Spring). It streams `patients.csv` and `observations.csv`, maps them to the domain model and builds a report: imported, skipped (code not in the reference table), type mismatch and malformed counts, patients per clinic, and the top-10 lab tests.
+
+```bash
+./mvnw -pl common test -Dtest=SyntheaFullImportTest -Dsurefire.failIfNoSpecifiedTests=false
+```
+
+That test runs the full import and prints the report. It is skipped automatically when `data/synthea/csv` does not exist. `common` is a library, so there is no command-line entry point; other modules reuse the importer through `SyntheaImporter.importFrom(Path)`.
+
+Notes:
+
+- Clinics are assigned deterministically: `CL-001` to `CL-300`, index = `abs(patientId.hashCode()) % 300 + 1`.
+- Only `CATEGORY = laboratory` is imported. Synthea has no reference ranges, so `common/src/main/resources/lab-reference.csv` holds them for 21 common labs. The values are plausible placeholders and need clinical review.
+- Observations whose LOINC code is not in the table are skipped and counted.
+- Some Synthea rows contradict the reference table (for example `TYPE = numeric` with value `0.0` and units `{presence}` for a text test). They are skipped and counted separately as type mismatches, not as malformed.
+- Malformed rows (bad date, empty or non-numeric value, unknown patient, short row, unsupported TYPE) are logged and skipped; the import continues.
+
 ## CI
 
 GitHub Actions runs `./mvnw -B verify` on pull requests to `main` and on pushes to `main`.
