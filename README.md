@@ -87,6 +87,28 @@ Notes:
 - Some Synthea rows contradict the reference table (for example `TYPE = numeric` with value `0.0` and units `{presence}` for a text test). They are skipped and counted separately as type mismatches, not as malformed.
 - Malformed rows (bad date, empty or non-numeric value, unknown patient, short row, unsupported TYPE) are logged and skipped; the import continues.
 
+## LOINC catalog
+
+`com.medlab.common.loinc.LoincCatalog` is a thread-safe lazy cache of lab test definitions (code, name, unit, normal and critical range, normal text values). It asks a `LoincSource` for a code the first time that code is requested and keeps the answer. The default source, `CsvLoincSource`, reads `lab-reference.csv`, parsing the file once on first use.
+
+```java
+LoincCatalog catalog = LoincCatalog.withDefaultSource();
+Optional<LoincEntry> potassium = catalog.find("2823-3"); // empty for an unknown code, never an exception
+```
+
+Why `ConcurrentHashMap.computeIfAbsent`:
+- The check and the load are one atomic step per key. If 32 threads ask for the same code at once, the source is called exactly once and all of them get the same entry.
+- Values are `Optional<LoincEntry>`. `computeIfAbsent` stores nothing when the mapping function returns `null`, so without the wrapper every lookup of an unknown code would hit the source again. Unknown codes are cached as `Optional.empty()`.
+
+Pitfalls of `computeIfAbsent`:
+- Do no long work inside the mapping function. It holds a lock on that part of the map, so other updates to the same bin wait. Keep `LoincSource.load` quick (`CsvLoincSource` does its one-time parse lazily under its own lock, and it is a single small file).
+- Never update the same map from inside the mapping function (for example a source that calls `catalog.find`). It can loop forever, deadlock, or throw `IllegalStateException: Recursive update`.
+- The function may be blocked by, or block, other keys in the same bin, so it must not depend on other threads making progress.
+
+A failed parse of the CSV is not remembered: it is retried on the next call.
+
+The Synthea importer still uses `ReferenceTable`. Moving it to `LoincCatalog` is a follow-up.
+
 ## CI
 
 GitHub Actions runs `./mvnw -B verify` on pull requests to `main` and on pushes to `main`.
